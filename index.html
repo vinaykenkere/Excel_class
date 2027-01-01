@@ -5,6 +5,195 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Session Materials: MS Excel for Educators</title>
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f4f8f5;
+      font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+      color: #1f2937;
+    }
+
+    /* Top Marquee */
+    .excel-marquee {
+      width: 100%;
+      overflow: hidden;
+      background: linear-gradient(90deg, #064d32, #107c41, #21a366);
+      padding: 16px 0;
+      border-bottom: 4px solid #a9dfbf;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    .marquee-content {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      animation: scroll 28s linear infinite;
+    }
+    .marquee-content span {
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 600;
+      padding: 0 34px;
+      letter-spacing: 0.4px;
+    }
+    .marquee-content .highlight {
+      color: #d8ff85;
+      font-weight: 800;
+    }
+    .excel-marquee:hover .marquee-content {
+      animation-play-state: paused;
+    }
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @media (max-width: 600px) {
+      .marquee-content span {
+        font-size: 14px;
+        padding: 0 18px;
+      }
+    }
+
+    /* Main Content Container */
+    .session-wrap {
+      max-width: 860px;
+      margin: 24px auto;
+      padding: 0 20px 28px;
+    }
+    .banner-card {
+      max-width: 650px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    }
+    .banner-img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .table-card {
+      margin-top: 20px;
+      background: #ffffff;
+      border-radius: 12px;
+      overflow-x: auto;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    }
+    .session-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+    }
+    .session-table th {
+      background: #0f172a;
+      color: #f8fafc;
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 0.95rem;
+    }
+    .session-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: middle;
+    }
+    .session-table tbody tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .session-table tbody tr:hover td {
+      background: #f0fdf4;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .badge-excel { background: #dcfce7; color: #166534; }
+    .badge-pdf   { background: #fee2e2; color: #991b1b; }
+    .badge-word  { background: #dbeafe; color: #1e40af; }
+    .dl-btn {
+      display: inline-block;
+      background: #15803d;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: background 0.15s ease;
+    }
+    .dl-btn:hover {
+      background: #166534;
+    }
+    .tip {
+      margin-top: 16px;
+      padding: 12px 16px;
+      background: #f0fdf4;
+      border-left: 4px solid #15803d;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      color: #14532d;
+    }
+    .footer-card {
+      margin-top: 28px;
+      padding: 20px 24px;
+      background: #ffffff;
+      border-top: 4px solid #15803d;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #334155;
+    }
+    .footer-card .credit-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+    .footer-card .author-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 2px 0;
+    }
+    .footer-card p {
+      margin: 2px 0;
+    }
+    .footer-contact {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: #1e293b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="excel-marquee">
+    <div class="marquee-content">
+      <span>📊 <b class="highlight">MS EXCEL FOR EDUCATORS</b></span>
+      <span>Every cell has a story. Every formula creates an opportunity.</span>
+      <span>🎓 Learn • Analyse • Automate • Innovate</span>
+      <span>Excel Skills for Smarter Education</span>
+      <span>📈 Smart Teaching Begins with Smart Data!</span>
+
+      <!-- Duplicate content for seamless scrolling -->
+      <span>📊 <b class="highlight">MS EXCEL FOR EDUCATORS</b></span>
+      <span>Every cell has a story. Every formula creates an opportunity.</span>
+      <span>🎓 Learn • Analyse • Automate • Innovate</span>
+      <span>Excel Skills for Smarter Education</span>
+      <span>📈 Smart Teaching Begins with Smart Data!</span>
+    </div>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session Materials: MS Excel for Educators</title>
+  <style>
     body {
       margin: 0;
       padding: 20px;
