@@ -7,6 +7,6 @@ Please download the four documents listed below before the session starts and ke
 | File | Format | Notes | Download |
 | :--- | :--- | :--- | :--- |
 | Salary and Tax Claculator 26-27| Excel | utility |[Download](https://github.com/vinaykenkere/Excel_class/blob/main/DCE_Salary%20statement%20and%20IT%20calculator_TY_2026-27_All%20version_23-12-2026.xlsm?raw=1) |
-| MS Excel problems | word | Question Bank | [Download](https://raw.githubusercontent.com/OWNER/REPO/main/downloads/data.csv) |
+| MS Excel problems | Pdf | Question Bank | [Download](https://raw.githubusercontent.com/OWNER/REPO/main/downloads/data.csv) |
 | MS Excel workbook | XLSX | Workbook | [Download](https://raw.githubusercontent.com/OWNER/REPO/main/downloads/template.xlsx) |
 | Study Certificate_template | Word | Template | [Download](https://github.com/OWNER/REPO/releases/download/v1.0.0/bundle.zip) |
